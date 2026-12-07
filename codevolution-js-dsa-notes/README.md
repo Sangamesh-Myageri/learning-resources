@@ -2,88 +2,100 @@
 
 Complete video-by-video Markdown reference notes for the [JavaScript Algorithms and Data Structures](https://www.youtube.com/playlist?list=PLC3y8-rFHvwjPxNAKvZpdnsr41E0fCMMP) playlist by Codevolution (**80 videos** total: 35 Algorithms + 45 Data Structures).
 
+- **Quick Revision:** [Big-O \& Data Structures Cheat Sheet](https://www.google.com/search?q=./00-cheat-sheet.md)
+
+## Export to MS Word (`.docx`)
+
+To combine all notes into a single formatted Word document with a table of contents using [Pandoc](https://pandoc.org/):
+
+```bash
+pandoc 00-cheat-sheet.md [0-8]*.md -o codevolution-js-dsa.docx --toc
+```
+
+---
+
 ## Part 1: JavaScript Algorithms (Videos 1–35)
 
-1. `01-introduction.md` — Introduction
-2. `02-what-is-an-algorithm.md` — What is an Algorithm?
-3. `03-time-and-space-complexity.md` — Time and Space Complexity
-4. `04-big-o-notation.md` — Big-O Notation
-5. `05-objects-and-arrays-big-o.md` — Objects and Arrays Big-O
-6. `06-math-algorithms.md` — Math Algorithms
-7. `07-fibonacci-sequence.md` — Fibonacci Sequence
-8. `08-factorial-of-a-number.md` — Factorial of a Number
-9. `09-prime-number.md` — Prime Number
-10. `10-power-of-two.md` — Power of Two
-11. `11-recursion.md` — Recursion
-12. `12-recursive-fibonacci-sequence.md` — Recursive Fibonacci Sequence
-13. `13-recursive-factorial-of-a-number.md` — Recursive Factorial of a Number
-14. `14-search-algorithms.md` — Search Algorithms
-15. `15-linear-search.md` — Linear Search
-16. `16-binary-search.md` — Binary Search
-17. `17-binary-search-solution.md` — Binary Search Solution
-18. `18-recursive-binary-search.md` — Recursive Binary Search
-19. `19-sorting-algorithms.md` — Sorting Algorithms
-20. `20-bubble-sort.md` — Bubble Sort
-21. `21-bubble-sort-solution.md` — Bubble Sort Solution
-22. `22-insertion-sort.md` — Insertion Sort
-23. `23-insertion-sort-solution.md` — Insertion Sort Solution
-24. `24-quick-sort.md` — Quick Sort
-25. `25-quick-sort-solution.md` — Quick Sort Solution
-26. `26-merge-sort.md` — Merge Sort
-27. `27-merge-sort-solution.md` — Merge Sort Solution
-28. `28-misc-problems.md` — Misc Problems
-29. `29-cartesian-product.md` — Cartesian Product
-30. `30-cartesian-product-solution.md` — Cartesian Product Solution
-31. `31-climbing-staircase.md` — Climbing Staircase
-32. `32-climbing-staircase-solution.md` — Climbing Staircase Solution
-33. `33-tower-of-hanoi.md` — Tower of Hanoi
-34. `34-tower-of-hanoi-solution.md` — Tower of Hanoi Solution
-35. `35-further-learning.md` — Further Learning
+1. [01 — Introduction](https://www.google.com/search?q=./01-introduction.md)
+2. [02 — What is an Algorithm?](https://www.google.com/search?q=./02-what-is-an-algorithm.md)
+3. [03 — Time and Space Complexity](https://www.google.com/search?q=./03-time-and-space-complexity.md)
+4. [04 — Big-O Notation](https://www.google.com/search?q=./04-big-o-notation.md)
+5. [05 — Objects and Arrays Big-O](https://www.google.com/search?q=./05-objects-and-arrays-big-o.md)
+6. [06 — Math Algorithms](https://www.google.com/search?q=./06-math-algorithms.md)
+7. [07 — Fibonacci Sequence](https://www.google.com/search?q=./07-fibonacci-sequence.md)
+8. [08 — Factorial of a Number](https://www.google.com/search?q=./08-factorial-of-a-number.md)
+9. [09 — Prime Number](https://www.google.com/search?q=./09-prime-number.md)
+10. [10 — Power of Two](https://www.google.com/search?q=./10-power-of-two.md)
+11. [11 — Recursion](https://www.google.com/search?q=./11-recursion.md)
+12. [12 — Recursive Fibonacci Sequence](https://www.google.com/search?q=./12-recursive-fibonacci-sequence.md)
+13. [13 — Recursive Factorial of a Number](https://www.google.com/search?q=./13-recursive-factorial-of-a-number.md)
+14. [14 — Search Algorithms](https://www.google.com/search?q=./14-search-algorithms.md)
+15. [15 — Linear Search](https://www.google.com/search?q=./15-linear-search.md)
+16. [16 — Binary Search](https://www.google.com/search?q=./16-binary-search.md)
+17. [17 — Binary Search Solution](https://www.google.com/search?q=./17-binary-search-solution.md)
+18. [18 — Recursive Binary Search](https://www.google.com/search?q=./18-recursive-binary-search.md)
+19. [19 — Sorting Algorithms](https://www.google.com/search?q=./19-sorting-algorithms.md)
+20. [20 — Bubble Sort](https://www.google.com/search?q=./20-bubble-sort.md)
+21. [21 — Bubble Sort Solution](https://www.google.com/search?q=./21-bubble-sort-solution.md)
+22. [22 — Insertion Sort](https://www.google.com/search?q=./22-insertion-sort.md)
+23. [23 — Insertion Sort Solution](https://www.google.com/search?q=./23-insertion-sort-solution.md)
+24. [24 — Quick Sort](https://www.google.com/search?q=./24-quick-sort.md)
+25. [25 — Quick Sort Solution](https://www.google.com/search?q=./25-quick-sort-solution.md)
+26. [26 — Merge Sort](https://www.google.com/search?q=./26-merge-sort.md)
+27. [27 — Merge Sort Solution](https://www.google.com/search?q=./27-merge-sort-solution.md)
+28. [28 — Misc Problems](https://www.google.com/search?q=./28-misc-problems.md)
+29. [29 — Cartesian Product](https://www.google.com/search?q=./29-cartesian-product.md)
+30. [30 — Cartesian Product Solution](https://www.google.com/search?q=./30-cartesian-product-solution.md)
+31. [31 — Climbing Staircase](https://www.google.com/search?q=./31-climbing-staircase.md)
+32. [32 — Climbing Staircase Solution](https://www.google.com/search?q=./32-climbing-staircase-solution.md)
+33. [33 — Tower of Hanoi](https://www.google.com/search?q=./33-tower-of-hanoi.md)
+34. [34 — Tower of Hanoi Solution](https://www.google.com/search?q=./34-tower-of-hanoi-solution.md)
+35. [35 — Further Learning](https://www.google.com/search?q=./35-further-learning.md)
 
 ## Part 2: JavaScript Data Structures (Videos 36–80)
 
-36. `36-ds-01-introduction.md` — Data Structures: Introduction
-37. `37-ds-02-array.md` — Data Structures: Array
-38. `38-ds-03-object.md` — Data Structures: Object
-39. `39-ds-04-set.md` — Data Structures: Set
-40. `40-ds-05-map.md` — Data Structures: Map
-41. `41-ds-06-stack-overview.md` — Stack Overview
-42. `42-ds-08-queue-overview.md` — Queue Overview
-43. `43-ds-09-queue-implementation.md` — Queue Implementation
-44. `44-ds-10-queue-implementation-optimised.md` — Queue Implementation Optimised
-45. `45-ds-11-circular-queue-overview.md` — Circular Queue Overview
-46. `46-ds-12-circular-queue-implementation.md` — Circular Queue Implementation
-47. `47-ds-13-linked-list-overview.md` — Linked List Overview
-48. `48-ds-14-linked-list-class.md` — Linked List Class
-49. `49-ds-15-linked-list-prepend.md` — Linked List Prepend
-50. `50-ds-16-linked-list-print.md` — Linked List Print
-51. `51-ds-17-linked-list-append.md` — Linked List Append
-52. `52-ds-18-linked-list-insert.md` — Linked List Insert
-53. `53-ds-19-linked-list-remove.md` — Linked List Remove
-54. `54-ds-20-linked-list-remove-value.md` — Linked List Remove Value
-55. `55-ds-21-linked-list-search.md` — Linked List Search
-56. `56-ds-22-linked-list-reverse.md` — Linked List Reverse
-57. `57-ds-23-linked-list-with-tail-overview.md` — Linked List with Tail Overview
-58. `58-ds-24-linked-list-with-tail-implementation.md` — Linked List with Tail Implementation
-59. `59-ds-25-linked-list-stack.md` — Linked List Stack
-60. `60-ds-26-linked-list-queue.md` — Linked List Queue
-61. `61-ds-27-doubly-linked-list.md` — Doubly Linked List
-62. `62-ds-28-hash-table-overview.md` — Hash Table Overview
-63. `63-ds-29-hash-table-implementation.md` — Hash Table Implementation
-64. `64-ds-30-hash-table-collisions.md` — Hash Table Collisions
-65. `65-ds-31-tree-overview.md` — Tree Overview
-66. `66-ds-32-binary-search-tree-overview.md` — Binary Search Tree Overview
-67. `67-ds-33-binary-search-tree-class.md` — Binary Search Tree Class
-68. `68-ds-34-binary-search-tree-insert.md` — Binary Search Tree Insert
-69. `69-ds-35-binary-search-tree-search.md` — Binary Search Tree Search
-70. `70-ds-36-binary-search-trees-depth-first-search.md` — Binary Search Trees Depth First Search
-71. `71-ds-37-binary-search-tree-breadth-first-search.md` — Binary Search Tree Breadth First Search
-72. `72-ds-38-binary-search-tree-min-max.md` — Binary Search Tree Min Max
-73. `73-ds-39-binary-search-tree-delete.md` — Binary Search Tree Delete
-74. `74-ds-40-graph-overview.md` — Graph Overview
-75. `75-ds-41-adjacency-matrix-of-a-graph.md` — Adjacency Matrix of a Graph
-76. `76-ds-42-adjacency-list-of-a-graph.md` — Adjacency List of a Graph
-77. `77-ds-43-graph-add-vertex-and-edge.md` — Graph Add Vertex and Edge
-78. `78-ds-44-graph-display-and-hasedge.md` — Graph Display and HasEdge
-79. `79-ds-45-graph-remove-edge-and-vertex.md` — Graph Remove Edge and Vertex
-80. `80-ds-46-further-learning.md` — Further Learning
+36. [36 (DS 1) — Data Structures: Introduction](https://www.google.com/search?q=./36-ds-01-introduction.md)
+37. [37 (DS 2) — Array](https://www.google.com/search?q=./37-ds-02-array.md)
+38. [38 (DS 3) — Object](https://www.google.com/search?q=./38-ds-03-object.md)
+39. [39 (DS 4) — Set](https://www.google.com/search?q=./39-ds-04-set.md)
+40. [40 (DS 5) — Map](https://www.google.com/search?q=./40-ds-05-map.md)
+41. [41 (DS 6) — Stack Overview](https://www.google.com/search?q=./41-ds-06-stack-overview.md)
+42. [42 (DS 8) — Queue Overview](https://www.google.com/search?q=./42-ds-08-queue-overview.md)
+43. [43 (DS 9) — Queue Implementation](https://www.google.com/search?q=./43-ds-09-queue-implementation.md)
+44. [44 (DS 10) — Queue Implementation Optimised](https://www.google.com/search?q=./44-ds-10-queue-implementation-optimised.md)
+45. [45 (DS 11) — Circular Queue Overview](https://www.google.com/search?q=./45-ds-11-circular-queue-overview.md)
+46. [46 (DS 12) — Circular Queue Implementation](https://www.google.com/search?q=./46-ds-12-circular-queue-implementation.md)
+47. [47 (DS 13) — Linked List Overview](https://www.google.com/search?q=./47-ds-13-linked-list-overview.md)
+48. [48 (DS 14) — Linked List Class](https://www.google.com/search?q=./48-ds-14-linked-list-class.md)
+49. [49 (DS 15) — Linked List Prepend](https://www.google.com/search?q=./49-ds-15-linked-list-prepend.md)
+50. [50 (DS 16) — Linked List Print](https://www.google.com/search?q=./50-ds-16-linked-list-print.md)
+51. [51 (DS 17) — Linked List Append](https://www.google.com/search?q=./51-ds-17-linked-list-append.md)
+52. [52 (DS 18) — Linked List Insert](https://www.google.com/search?q=./52-ds-18-linked-list-insert.md)
+53. [53 (DS 19) — Linked List Remove](https://www.google.com/search?q=./53-ds-19-linked-list-remove.md)
+54. [54 (DS 20) — Linked List Remove Value](https://www.google.com/search?q=./54-ds-20-linked-list-remove-value.md)
+55. [55 (DS 21) — Linked List Search](https://www.google.com/search?q=./55-ds-21-linked-list-search.md)
+56. [56 (DS 22) — Linked List Reverse](https://www.google.com/search?q=./56-ds-22-linked-list-reverse.md)
+57. [57 (DS 23) — Linked List with Tail Overview](https://www.google.com/search?q=./57-ds-23-linked-list-with-tail-overview.md)
+58. [58 (DS 24) — Linked List with Tail Implementation](https://www.google.com/search?q=./58-ds-24-linked-list-with-tail-implementation.md)
+59. [59 (DS 25) — Linked List Stack](https://www.google.com/search?q=./59-ds-25-linked-list-stack.md)
+60. [60 (DS 26) — Linked List Queue](https://www.google.com/search?q=./60-ds-26-linked-list-queue.md)
+61. [61 (DS 27) — Doubly Linked List](https://www.google.com/search?q=./61-ds-27-doubly-linked-list.md)
+62. [62 (DS 28) — Hash Table Overview](https://www.google.com/search?q=./62-ds-28-hash-table-overview.md)
+63. [63 (DS 29) — Hash Table Implementation](https://www.google.com/search?q=./63-ds-29-hash-table-implementation.md)
+64. [64 (DS 30) — Hash Table Collisions](https://www.google.com/search?q=./64-ds-30-hash-table-collisions.md)
+65. [65 (DS 31) — Tree Overview](https://www.google.com/search?q=./65-ds-31-tree-overview.md)
+66. [66 (DS 32) — Binary Search Tree Overview](https://www.google.com/search?q=./66-ds-32-binary-search-tree-overview.md)
+67. [67 (DS 33) — Binary Search Tree Class](https://www.google.com/search?q=./67-ds-33-binary-search-tree-class.md)
+68. [68 (DS 34) — Binary Search Tree Insert](https://www.google.com/search?q=./68-ds-34-binary-search-tree-insert.md)
+69. [69 (DS 35) — Binary Search Tree Search](https://www.google.com/search?q=./69-ds-35-binary-search-tree-search.md)
+70. [70 (DS 36) — Binary Search Trees Depth First Search](https://www.google.com/search?q=./70-ds-36-binary-search-trees-depth-first-search.md)
+71. [71 (DS 37) — Binary Search Tree Breadth First Search](https://www.google.com/search?q=./71-ds-37-binary-search-tree-breadth-first-search.md)
+72. [72 (DS 38) — Binary Search Tree Min Max](https://www.google.com/search?q=./72-ds-38-binary-search-tree-min-max.md)
+73. [73 (DS 39) — Binary Search Tree Delete](https://www.google.com/search?q=./73-ds-39-binary-search-tree-delete.md)
+74. [74 (DS 40) — Graph Overview](https://www.google.com/search?q=./74-ds-40-graph-overview.md)
+75. [75 (DS 41) — Adjacency Matrix of a Graph](https://www.google.com/search?q=./75-ds-41-adjacency-matrix-of-a-graph.md)
+76. [76 (DS 42) — Adjacency List of a Graph](https://www.google.com/search?q=./76-ds-42-adjacency-list-of-a-graph.md)
+77. [77 (DS 43) — Graph Add Vertex and Edge](https://www.google.com/search?q=./77-ds-43-graph-add-vertex-and-edge.md)
+78. [78 (DS 44) — Graph Display and HasEdge](https://www.google.com/search?q=./78-ds-44-graph-display-and-hasedge.md)
+79. [79 (DS 45) — Graph Remove Edge and Vertex](https://www.google.com/search?q=./79-ds-45-graph-remove-edge-and-vertex.md)
+80. [80 (DS 46) — Further Learning](https://www.google.com/search?q=./80-ds-46-further-learning.md)
